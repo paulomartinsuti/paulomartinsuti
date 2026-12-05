@@ -21,18 +21,3 @@ accessible.
 - CNPI investment analyst · IBGC-certified fiscal board member
 
 📫 Reach me on [X](https://x.com/paulomartins_w)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
